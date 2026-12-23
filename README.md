@@ -1,11 +1,9 @@
 <p align="center"><img src="assets/banner.svg" alt="NETRA: don't trust the claim, verify it" width="100%"></p>
 
-<p align="center">
-[![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue?style=for-the-badge&logo=github)](https://github.com/rexumbrae369/NETRA/archive/refs/heads/main.zip)
-[![Release](https://img.shields.io/github/v/release/rexumbrae369/NETRA?style=for-the-badge&logo=github)](https://github.com/rexumbrae369/NETRA/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/rexumbrae369/NETRA/ci.yml?style=for-the-badge)](https://github.com/rexumbrae369/NETRA/actions)
-[![License](https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--4.0-green?style=for-the-badge)](LICENSE)
-</p>
+<p align="center">[![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue?style=for-the-badge&logo=github)](https://github.com/rexumbrae369/NETRA/archive/refs/heads/main.zip)</p>
+<p align="center">[![Release](https://img.shields.io/github/v/release/rexumbrae369/NETRA?style=for-the-badge&logo=github)](https://github.com/rexumbrae369/NETRA/releases/latest)</p>
+<p align="center">[![CI](https://img.shields.io/github/actions/workflow/status/rexumbrae369/NETRA/ci.yml?style=for-the-badge)](https://github.com/rexumbrae369/NETRA/actions)</p>
+<p align="center">[![License](https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--4.0-green?style=for-the-badge)](LICENSE)</p>
 
 <p align="center"><a href="#why-netra">Why</a> | <a href="#the-journey-of-a-claim">Journey</a> | <a href="#how-a-claim-is-verified">Verification</a> | <a href="#try-the-confidence-math">Confidence</a> | <a href="#statutory-hooks">Law</a> | <a href="#architecture">Architecture</a> | <a href="#quickstart">Quickstart</a> | <a href="#faq">FAQ</a> | <a href="#contribute">Contribute</a></p>
 
