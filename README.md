@@ -298,5 +298,5 @@ NETRA welcomes verified incident extracts, legal-provision mappings, Rust verifi
 | Auditing the verifier | Try to make a tampered input pass |
 | Improving the interface | Make the evidence path easier to read |
 
-<p align="center"><b>Why fear when NETRA is watching!</b></p>
+<p align="center"><b>Why fear when NETRA is watching!!</b></p>
 <p align="center"><b>Made with ❤️ and a little bit of Pruthvi's brain 🧠</b></p>
