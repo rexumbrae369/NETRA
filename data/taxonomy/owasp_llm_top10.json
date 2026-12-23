@@ -1,0 +1,67 @@
+{
+  "catalog": "OWASP Top 10 for Large Language Model Applications",
+  "version": "2023",
+  "source": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+  "entries": [
+    {
+      "code": "LLM01",
+      "label": "Prompt Injection",
+      "description": "An attacker manipulates a large language model through crafted input so that the model ignores its instructions, reveals hidden prompts, or takes unintended actions. Direct injection arrives in the user prompt. Indirect injection is planted in retrieved documents, web pages, or tool output.",
+      "mitre_atlas_refs": ["AML.T0043", "AML.T0048", "AML.T0050"]
+    },
+    {
+      "code": "LLM02",
+      "label": "Insecure Output Handling",
+      "description": "Downstream components accept model output without validation and pass it into browsers, shells, SQL, or other interpreters. The model becomes a confused deputy that can turn generated text into cross-site scripting, remote code execution, or privilege escalation.",
+      "mitre_atlas_refs": ["AML.T0050", "AML.T0049", "AML.T0011"]
+    },
+    {
+      "code": "LLM03",
+      "label": "Training Data Poisoning",
+      "description": "Training, fine-tuning, or embedding data is altered so the model learns backdoors, biased decisions, or false associations. Poison can enter through scraped corpora, feedback loops, or a compromised data vendor.",
+      "mitre_atlas_refs": ["AML.T0020", "AML.T0018", "AML.T0010"]
+    },
+    {
+      "code": "LLM04",
+      "label": "Model Denial of Service",
+      "description": "Inputs are crafted to force unusually expensive inference, context windows, or tool loops, denying service to other users or inflating the operator's compute bill.",
+      "mitre_atlas_refs": ["AML.T0029", "AML.T0034", "AML.T0046"]
+    },
+    {
+      "code": "LLM05",
+      "label": "Supply Chain Vulnerabilities",
+      "description": "A pretrained model, dataset, plugin, or orchestration package is compromised before it reaches the deployer. The vulnerable component is inherited by every downstream application.",
+      "mitre_atlas_refs": ["AML.T0010", "AML.T0011", "AML.T0002"]
+    },
+    {
+      "code": "LLM06",
+      "label": "Sensitive Information Disclosure",
+      "description": "The model emits secrets, personal data, or proprietary text memorized from training or placed into the context window, including through carefully chosen prompts.",
+      "mitre_atlas_refs": ["AML.T0024", "AML.T0025", "AML.T0036"]
+    },
+    {
+      "code": "LLM07",
+      "label": "Insecure Plugin Design",
+      "description": "A tool or plugin exposed to the model accepts free-form model output, fails to authenticate the caller, or grants broader access than the user who invoked the assistant.",
+      "mitre_atlas_refs": ["AML.T0040", "AML.T0047", "AML.T0011"]
+    },
+    {
+      "code": "LLM08",
+      "label": "Excessive Agency",
+      "description": "An application lets a model call tools, move money, change records, or actuate a physical system with too little confirmation, scope control, or human oversight.",
+      "mitre_atlas_refs": ["AML.T0047", "AML.T0048", "AML.T0050"]
+    },
+    {
+      "code": "LLM09",
+      "label": "Overreliance",
+      "description": "People or institutions treat model output as authoritative. Hallucinated citations, misclassification, or fluent medical and legal advice is acted on without an independent check.",
+      "mitre_atlas_refs": ["AML.T0047", "AML.T0048", "AML.T0031"]
+    },
+    {
+      "code": "LLM10",
+      "label": "Model Theft",
+      "description": "An adversary copies model weights, extracts a functional replica through a query API, or steals a deployed artifact from an exposed repository.",
+      "mitre_atlas_refs": ["AML.T0024", "AML.T0044", "AML.T0005"]
+    }
+  ]
+}

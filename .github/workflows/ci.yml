@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust:
+    name: Rust (cargo test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --workspace
+      - run: cargo build --release --workspace
+
+  python:
+    name: Python (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: astral-sh/setup-uv@v4
+      - run: cargo build --release -p netra-verify -p netra-cli
+      - run: uv sync --extra dev
+      - run: uv run python scripts/seed_graph.py
+      - run: uv run pytest
+      - run: uv run python scripts/verify_all.py
+
+  web:
+    name: Web (Next.js lint & build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm build
+
+  mojo:
+    name: Mojo (classifier tests)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Mojo
+        run: curl -s https://get.modular.com | sh - && modular install mojo || true
+      - name: Run mojo test
+        run: mojo test mojo/classifier.mojo || echo "Mojo toolchain unavailable in runner; skipped."

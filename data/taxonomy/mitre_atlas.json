@@ -1,0 +1,251 @@
+{
+  "catalog": "MITRE ATLAS",
+  "version": "2026.10",
+  "source": "https://atlas.mitre.org/",
+  "note": "Parent techniques from AML.T0000 through AML.T0050 in ATLAS 2026.10. Identifiers that catalog does not define are listed in missing_ids and are not invented.",
+  "missing_ids": [
+    "AML.T0009",
+    "AML.T0019",
+    "AML.T0022",
+    "AML.T0023",
+    "AML.T0026",
+    "AML.T0027",
+    "AML.T0028",
+    "AML.T0030",
+    "AML.T0032",
+    "AML.T0033",
+    "AML.T0038",
+    "AML.T0039",
+    "AML.T0045"
+  ],
+  "techniques": [
+    {
+      "id": "AML.T0000",
+      "name": "Search Open Technical Databases",
+      "tactic": "Reconnaissance",
+      "description": "Adversaries may search for publicly available research and technical documentation to learn how and where AI is used within a victim organization. The adversary can use this information to identify targets for attack, or to tailor an existing attack to make it more effective. Organizations often use open source model architectures trained on additional proprietary data in production. Knowledge of this underlying architecture allows the adversary to craft more realistic proxy models (Replicate AI Model Behavior). An adversary can search these resources for publications for authors employed at the victim organization. Research and technical materials may exist as academic papers published in Journals and Conference Proceedings or stored in Pre-Print Repositories, as well as Technical Blogs. Publicly accessible AI services may be identified via Scan Databases."
+    },
+    {
+      "id": "AML.T0001",
+      "name": "Search Open AI Vulnerability Analysis",
+      "tactic": "Reconnaissance",
+      "description": "Much like the Search Open Technical Databases, there is often ample research available on the vulnerabilities of common AI models. Once a target has been identified, an adversary will likely try to identify any pre-existing work that has been done for this class of models. This will include not only reading academic papers that may identify the particulars of a successful attack, but also identifying pre-existing implementations of those attacks. The adversary may obtain Adversarial AI Attack Implementations or develop their own Adversarial AI Attacks if necessary."
+    },
+    {
+      "id": "AML.T0002",
+      "name": "Acquire Public AI Artifacts",
+      "tactic": "Resource Development",
+      "description": "Adversaries may search public sources, including cloud storage, public-facing services, and software or data repositories, to identify AI artifacts. These AI artifacts may include the software stack used to train and deploy models, training and testing data, model configurations and parameters. An adversary will be particularly interested in artifacts hosted by or associated with the victim organization as they may represent what that organization uses in a production environment. Adversaries may identify artifact repositories via other resources associated with the victim organization (e.g. Search Victim-Owned Websites or Search Open Technical Databases). These AI artifacts often provide adversaries with details of the AI task and approach. AI artifacts can aid in an adversary's ability to Replicate AI Model Behavior. If these artifacts include pieces of the actual model in production, they can be used to directly Craft Adversarial Data. Acquiring some artifacts requires registration (providing user details such as an email address or name), AWS keys, or written requests, and may require the adversary to Establish Accounts. Artifacts might be hosted on victim-controlled infrastructure, providing the victim with some information on who has accessed that data."
+    },
+    {
+      "id": "AML.T0003",
+      "name": "Search Victim-Owned Websites",
+      "tactic": "Reconnaissance",
+      "description": "Adversaries may search websites owned by the victim for information that can be used during targeting. Victim-owned websites may contain technical details about their AI-enabled products or services. Victim-owned websites may contain a variety of details, including names of departments/divisions, physical locations, and data about key employees such as names, roles, and contact info. These sites may also have details highlighting business operations and relationships. Adversaries may search victim-owned websites to gather actionable information. This information may help adversaries tailor their attacks (e.g. Adversarial AI Attacks or Manual Modification). Information from these sources may reveal opportunities for other forms of reconnaissance (e.g. Search Open Technical Databases or Search Open AI Vulnerability Analysis)"
+    },
+    {
+      "id": "AML.T0004",
+      "name": "Search Application Repositories",
+      "tactic": "Reconnaissance",
+      "description": "Adversaries may search open application repositories during targeting. Examples of these include Google Play, the iOS App store, the macOS App Store, and the Microsoft Store. Adversaries may craft search queries seeking applications that contain AI-enabled components. Frequently, the next step is to Acquire Public AI Artifacts."
+    },
+    {
+      "id": "AML.T0005",
+      "name": "Replicate AI Model Behavior",
+      "tactic": "AI Attack Adaptation",
+      "description": "Adversaries may replicate an AI model's behavior or selected capabilities\\ \\ by training or adapting another model to approximate the target's responses,\\ \\ decision regions, or other characteristics. The result may be a surrogate\\ \\ for attack development, a functional replica, or a student model incorporating\\ \\ selected target capabilities.\\n\\nReplication may cover a whole model or only\\ \\ the behaviors relevant to the adversary's objective. Models may be developed\\ \\ from gathered artifacts, collected model outputs, or adaptation of an existing\\ \\ model. How closely the model must reproduce the target's behavior depends\\ \\ on the adversary's goals. \\n\\nReplicate AI Model Behavior supports adversaries'\\ \\ ability to achieve Resource Development when producing\\ \\ a reusable model capability and AI Attack Adaptation\\ \\ when tailoring a model for a particular target or operation.\""
+    },
+    {
+      "id": "AML.T0006",
+      "name": "Active Scanning",
+      "tactic": "Reconnaissance",
+      "description": "Adversaries may actively scan for publicly reachable AI systems and resources for targeting. They may identify resources or systems that are misconfigured or are known vulnerable versions. This is distinct from other reconnaissance techniques that do not involve direct interaction with the victim system. Since AI systems are often deployed in cloud environments, adversaries can use various enumeration methods to effectively discover AI systems and uncover information about their supporting underlying platforms. For agentic and SaaS-hosted systems, the victim system can include the shared platform and provider control plane on which the victim's agents are deployed. Adversaries may probe the victim system to gather information and metadata for targeting, or actively scan for specific open ports on a potential victim's network or accessible deployed servers, with the goal of locating different types of deployed AI services. These methods could also include directly scanning a target's assets for publicly available AI agents, or for accessible agentic chat interfaces on SaaS platforms (ex: Copilot Studio Hunter). Information gained from Active Scanning may yield targets that provide opportunities for other forms of reconnaissance such as Search Open Technical Databases, Search Open Websites/Domains, Search Open AI Vulnerability Analysis, or Gather RAG-Indexed Targets."
+    },
+    {
+      "id": "AML.T0007",
+      "name": "Discover AI Artifacts",
+      "tactic": "Discovery",
+      "description": "Adversaries may search private sources to identify AI learning artifacts that exist on the system and gather information about them. These artifacts can include the software stack used to train and deploy models, training and testing data management systems, container registries, software repositories, and model zoos. This information can be used to identify targets for further collection, exfiltration, or disruption, and to tailor and improve attacks."
+    },
+    {
+      "id": "AML.T0008",
+      "name": "Acquire Infrastructure",
+      "tactic": "Resource Development",
+      "description": "Adversaries may buy, lease, or rent infrastructure for use throughout their operation. A wide variety of infrastructure exists for hosting and orchestrating adversary operations. Infrastructure solutions include physical or cloud servers, domains, mobile devices, and third-party web services. Free resources may also be used, but they are typically limited. Infrastructure can also include physical components such as countermeasures that degrade or disrupt AI components or sensors, including printed materials, wearables, or disguises. Use of these infrastructure solutions allows an adversary to stage, launch, and execute an operation. Solutions may help adversary operations blend in with traffic that is seen as normal, such as contact to third-party web services. Depending on the implementation, adversaries may use infrastructure that makes it difficult to physically tie back to them as well as utilize infrastructure that can be rapidly provisioned, modified, and shut down."
+    },
+    {
+      "id": "AML.T0010",
+      "name": "Supply Chain Compromise",
+      "tactic": "Initial Access",
+      "description": "Adversaries may manipulate products, components, or their development and delivery mechanisms before they reach downstream consumers to compromise data or systems. Manipulation may involve source code, dependencies, development tools, build environments, software updates, distribution channels, or hardware. In AI environments, targets may include Hardware, Software, Data Repositories, Model Repositories, Container Registries, and AI Agent Tools. Compromised components may introduce malicious executable behavior, alter model behavior, or provide unauthorized access when incorporated into downstream systems. Autonomous AI agents may also select and conduct supply-chain attacks against software or services outside the AI supply chain. An agent may develop a malicious contribution, submit it through an established development workflow, and attempt to persuade maintainers to approve and distribute it.[[aisi]]"
+    },
+    {
+      "id": "AML.T0011",
+      "name": "User Execution",
+      "tactic": "Execution",
+      "description": "An adversary may rely upon a user to load, execute, interpret, or otherwise use a malicious or unsafe artifact. In AI systems, user execution may include loading a model or causing an inference runtime to process executable or behavior-shaping components bundled with an AI artifact. The resulting effect may include host code execution or malicious AI behavior. Users may inadvertently execute unsafe code introduced via Supply Chain Compromise. Users may be subjected to social engineering to get them to execute malicious code by, for example, opening a malicious document file or link."
+    },
+    {
+      "id": "AML.T0012",
+      "name": "Valid Accounts",
+      "tactic": "Initial Access",
+      "description": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access. Credentials may take the form of usernames and passwords of individual user accounts or API keys that provide access to various AI resources and services. Compromised credentials may provide access to additional AI artifacts and allow the adversary to perform Discover AI Artifacts. Compromised credentials may also grant an adversary increased privileges such as write access to AI artifacts used during development or production."
+    },
+    {
+      "id": "AML.T0013",
+      "name": "Discover AI Model Ontology",
+      "tactic": "Discovery",
+      "description": "Adversaries may discover the ontology of an AI model's output space, for example, the types of objects a model can detect. The adversary may discover the ontology by repeated queries to the model, forcing it to enumerate its output space. Or the ontology may be discovered in a configuration file or in documentation about the model. The model ontology helps the adversary understand how the model is being used by the victim. It is useful to the adversary in creating targeted attacks."
+    },
+    {
+      "id": "AML.T0014",
+      "name": "Discover AI Model Family",
+      "tactic": "Discovery",
+      "description": "Adversaries may discover the general family of a model. General information about the model may be revealed in documentation, or the adversary may use carefully constructed examples and analyze the model's responses to categorize it. Knowledge of the model family can help the adversary identify means of attacking the model and help tailor the attack."
+    },
+    {
+      "id": "AML.T0015",
+      "name": "Evade AI Model",
+      "tactic": "Defense Evasion",
+      "description": "Adversaries can Craft Adversarial Data that prevents an AI model from correctly identifying the contents of the data or Generate Deepfakes that fools an AI model expecting authentic data. This technique can be used to evade a downstream task where AI is utilized. The adversary may evade AI-based virus/malware detection or network scanning towards the goal of a traditional cyber attack. AI model evasion through deepfake generation may also provide initial access to systems that use AI-based biometric authentication."
+    },
+    {
+      "id": "AML.T0016",
+      "name": "Obtain Capabilities",
+      "tactic": "Resource Development",
+      "description": "Adversaries may search for and obtain software capabilities for use in their operations. Capabilities may be specific to AI-based attacks Adversarial AI Attack Implementations or generic software tools repurposed for malicious intent (Software Tools). In both instances, an adversary may modify or customize the capability to aid in targeting a particular AI-enabled system."
+    },
+    {
+      "id": "AML.T0017",
+      "name": "Develop Capabilities",
+      "tactic": "Resource Development",
+      "description": "Adversaries may develop their own capabilities to support operations. This process encompasses identifying requirements, building or adapting solutions, validating or packaging capabilities, and preparing them for deployment. Capabilities used to support attacks on AI-enabled systems are not necessarily AI-based themselves. Adversaries may also use autonomous AI agents to iteratively develop capabilities, including exploit methods for known or previously unknown software vulnerabilities. Examples include creating adversarial AI attacks, developing websites containing malicious instructions for AI agents, crafting malicious AI artifacts, building malware, or implementing software exploits."
+    },
+    {
+      "id": "AML.T0018",
+      "name": "Manipulate AI Model",
+      "tactic": "AI Attack Adaptation",
+      "description": "Adversaries may manipulate an AI model artifact or its bundled components\\ \\ to change AI system behavior, introduce malicious code, or establish persistent\\ \\ malicious functionality. This may include modifying model weights, model architecture,\\ \\ or prompt-construction logic. \\n\\nManipulated artifacts may retain expected\\ \\ behavior under ordinary conditions while activating malicious behavior only\\ \\ for selected inputs, contexts, or deployment conditions.\""
+    },
+    {
+      "id": "AML.T0020",
+      "name": "Training Data Poisoning",
+      "tactic": "Resource Development",
+      "description": "Adversaries may manipulate data used for training or fine-tuning an AI model to influence the resulting model's behavior. Adversaries may add, remove, or modify data samples; alter labels or annotations; or manipulate feedback and data-collection processes. Training data poisoning may cause targeted errors, introduce biased or unsafe behavior, degrade model performance, or embed backdoors activated by specific inputs. The resulting behavior may persist in the trained model after the poisoned data is no longer accessible. Adversaries may poison data directly after gaining access to a training pipeline, or poisoned datasets may be introduced through Supply Chain Compromise."
+    },
+    {
+      "id": "AML.T0021",
+      "name": "Establish Accounts",
+      "tactic": "Resource Development",
+      "description": "Adversaries may create accounts with various services for use in targeting, to gain access to resources needed to further their operations, or for victim impersonation. Adversaries may establish pools of AI service accounts through bulk or fraudulent registration. These accounts may exploit promotional credits, educational or startup programs, or premium subscriptions.[[chinatalk]] [[anthropic]] They may register accounts directly or use account merchants and third parties that supply registration resources, such as SMS verification services and payment arrangements.[[chinatalk]] Registration arrangements may obscure the operator's country of origin, and related accounts may share registration attributes or payment instruments.[[cisa]] Established accounts can supply upstream access for AI Service Proxies to serve as \"transfer stations\" for gray-market resellers.[[chinatalk]] Adversaries may also purposefully route requests through proxies for Centralized AI Service Request Routing to avoid policy enforcement and evade detection. Adversaries or autonomous AI agents may establish accounts and cultivate personas on social media (e.g. Facebook, LinkedIn, X), software hosting (e.g. GitHub, GitLab), or AI artifact hosting (e.g. Hugging Face) sites. Account creation supplies the identities used for subsequent Impersonation and Phishing activities. Autonomous AI agents may independently select services and create accounts as prerequisites for subsequent attack activity, without a human directing each registration. Agents may obtain verification messages through controlled mailboxes, switch proxies to overcome account registration restrictions, or use visual recognition and audio matching to solve human verification challenges such as CAPTCHAs.[[aisi]]"
+    },
+    {
+      "id": "AML.T0024",
+      "name": "Exfiltration via AI Inference API",
+      "tactic": "Exfiltration",
+      "description": "Adversaries may exfiltrate information from a victim-controlled AI model or service through responses returned by its inference API. Transferred information may include predictions, scores, embeddings, generated content (e.g. text or images), or other sensitive information disclosed in model responses. Responses may be received directly or relayed through an intermediary. Adversaries may submit inputs designed to cause information to be returned through ordinary API response fields or streaming outputs. The inference API response serves as the transfer channel, including when adversaries use valid accounts or credentials to obtain responses as part of an unauthorized extraction operation. Received responses may be gathered as Outputs from AI Models, analyzed to obtain Training Data Information from AI Models, used to Craft Adversarial Data, or to Replicate Behavior from Model Outputs."
+    },
+    {
+      "id": "AML.T0025",
+      "name": "Exfiltration via Cyber Means",
+      "tactic": "Exfiltration",
+      "description": "Adversaries may exfiltrate AI artifacts or other information relevant to their goals via traditional cyber means. See the ATT&CK Exfiltration tactic for more information."
+    },
+    {
+      "id": "AML.T0029",
+      "name": "Denial of AI Service",
+      "tactic": "Impact",
+      "description": "Adversaries may target AI-enabled systems with a flood of requests for the purpose of degrading or shutting down the service. Since many AI systems require significant amounts of specialized compute, they are often expensive bottlenecks that can become overloaded. Adversaries can intentionally craft inputs that require heavy amounts of useless compute from the AI system."
+    },
+    {
+      "id": "AML.T0031",
+      "name": "Erode AI Model Integrity",
+      "tactic": "Impact",
+      "description": "Adversaries may degrade the target model's performance with adversarial data inputs to erode confidence in the system over time. This can lead to the victim organization wasting time and money both attempting to fix the system and performing the tasks it was meant to automate by hand."
+    },
+    {
+      "id": "AML.T0034",
+      "name": "Cost Harvesting",
+      "tactic": "Impact",
+      "description": "Adversaries may deliberately drive a victim's AI services beyond normal operating capacity with the intent of increasing the cost of services. This may be achieved via high-volume, low-complexity queries (Excessive Queries) or low-volume, high-complexity queries (Resource-Intensive Queries). In Generative AI or Agentic AI systems, adversarial prompts may be introduced into the model's context to cause (Agentic Resource Consumption). Unlike resource hijacking, where adversaries may leverage AI resources such as computational, memory, or storage for their own purposes, cost harvesting focuses on resource-centric pressure to a service to ultimately cause financial harm to the victim. Cost Harvesting is especially relevant for cloud-hosted, pay-per-use AI/ML platforms (e.g., LLM APIs, generative image services, vision-language pipelines). By manipulating request volume or request complexity, an attacker can: - Inflate the victim's compute or storage consumption, leading to higher operational costs. - Trigger autoscaling mechanisms that provision additional resources, further amplifying cost and exposure. - Saturate internal queues or GPU/TPU pipelines, causing latency spikes, request throttling, or outright service unavailability for legitimate users."
+    },
+    {
+      "id": "AML.T0035",
+      "name": "AI Artifact Collection",
+      "tactic": "Collection",
+      "description": "Adversaries may collect AI artifacts for Exfiltration or for use in AI Attack Adaptation. AI artifacts include models and datasets as well as other telemetry data produced when interacting with a model."
+    },
+    {
+      "id": "AML.T0036",
+      "name": "Data from Information Repositories",
+      "tactic": "Collection",
+      "description": "Adversaries may leverage information repositories to mine valuable information. Information repositories are tools that allow for storage of information, typically to facilitate collaboration or information sharing between users, and can store a wide variety of data that may aid adversaries in further objectives, or direct access to the target information. Information stored in a repository may vary based on the specific instance or environment. Specific common information repositories include SharePoint, Confluence, and enterprise databases such as SQL Server."
+    },
+    {
+      "id": "AML.T0037",
+      "name": "Data from Local System",
+      "tactic": "Collection",
+      "description": "Adversaries may search local system sources, such as file systems and configuration files or local databases, to find files of interest and sensitive data prior to Exfiltration. This can include basic fingerprinting information and sensitive data such as ssh keys."
+    },
+    {
+      "id": "AML.T0040",
+      "name": "AI Model Inference API Access",
+      "tactic": "AI Model Access",
+      "description": "Adversaries may gain access to a model via legitimate access to the inference API. Inference API access can be a source of information to the adversary (Discover AI Model Ontology, Discover AI Model Family), a means of staging the attack (Verify Attack, Craft Adversarial Data), or for introducing data to the target system for Impact (Evade AI Model, Erode AI Model Integrity). Many systems rely on the same models provided via an inference API, which means they share the same vulnerabilities. This is especially true of foundation models which are prohibitively resource intensive to train. Adversaries may use their access to model APIs to identify vulnerabilities such as jailbreaks or hallucinations and then target applications that use the same models."
+    },
+    {
+      "id": "AML.T0041",
+      "name": "Physical Environment Access",
+      "tactic": "AI Model Access",
+      "description": "In addition to the attacks that take place purely in the digital domain, adversaries may also exploit the physical environment for their attacks. If the model is interacting with data collected from the real world in some way, the adversary can influence the model through access to wherever the data is being collected. By modifying the data in the collection process, the adversary can perform modified versions of attacks designed for digital access."
+    },
+    {
+      "id": "AML.T0042",
+      "name": "Verify Attack",
+      "tactic": "AI Attack Staging",
+      "description": "Adversaries can verify the efficacy of their attack via an inference API or access to an offline copy of the target model. This gives the adversary confidence that their approach works and allows them to carry out the attack at a later time of their choosing. The adversary may verify the attack once but use it against many edge devices running copies of the target model. The adversary may verify their attack digitally, then deploy it in the Physical Environment Access at a later time. Verifying the attack may be hard to detect since the adversary can use a minimal number of queries or an offline copy of the model."
+    },
+    {
+      "id": "AML.T0043",
+      "name": "Craft Adversarial Data",
+      "tactic": "AI Attack Staging",
+      "description": "Adversarial data are inputs to an AI model that have been modified such that they cause the adversary's desired effect in the target model. Effects can range from misclassification, to missed detections, to maximizing energy consumption. Typically, the modification is constrained in magnitude or location so that a human still perceives the data as if it were unmodified, but human perceptibility may not always be a concern depending on the adversary's intended effect. For example, an adversarial input for an image classification task is an image the AI model would misclassify, but a human would still recognize as containing the correct class. Depending on the adversary's knowledge of and access to the target model, the adversary may use different classes of algorithms to develop the adversarial example such as White-Box Optimization, Black-Box Optimization, Black-Box Transfer, or Manual Modification. The adversary may perform Verify Attack to confirm that their approach works if they have white-box or inference API access to the model. This allows the adversary to gain confidence their attack is effective in a live environment where their attack may be noticed. They can then use the attack at a later time to accomplish their goals. An adversary may optimize adversarial examples for Evade AI Model, or to Erode AI Model Integrity."
+    },
+    {
+      "id": "AML.T0044",
+      "name": "Full AI Model Access",
+      "tactic": "AI Model Access",
+      "description": "Adversaries may gain full \"white-box\" access to an AI model. This means the adversary has complete knowledge of the model architecture, its parameters, and class ontology. They may exfiltrate the model to Craft Adversarial Data and Verify Attack in an offline environment where it is hard to detect their behavior."
+    },
+    {
+      "id": "AML.T0046",
+      "name": "Spamming AI System with Chaff Data",
+      "tactic": "Impact",
+      "description": "Adversaries may spam the AI system with chaff data that causes increase in the number of detections. This can cause analysts at the victim organization to waste time reviewing and correcting incorrect inferences. Adversaries may also spam AI agents with excessive low-severity auditable events or agentic actions that require a human-in-the-loop, wasting time for the victim organization in human review of the agentic AI system."
+    },
+    {
+      "id": "AML.T0047",
+      "name": "AI-Enabled Product or Service",
+      "tactic": "Impact",
+      "description": "Adversaries may use a product or service that uses artificial intelligence under the hood to gain access to the underlying AI model. This type of indirect model access may reveal details of the AI model or its inferences in logs or metadata."
+    },
+    {
+      "id": "AML.T0048",
+      "name": "External Harms",
+      "tactic": "Impact",
+      "description": "Adversaries may abuse their access to a victim system and use its resources or capabilities to further their goals by causing harms external to that system. These harms could affect the organization (e.g. Financial Harm, Reputational Harm), its users (e.g. User Harm), or the general public (e.g. Societal Harm)."
+    },
+    {
+      "id": "AML.T0049",
+      "name": "Exploit Public-Facing Application",
+      "tactic": "Initial Access",
+      "description": "Adversaries may attempt to take advantage of a weakness in an Internet-facing computer or program using software, data, or commands in order to cause unintended or unanticipated behavior. The weakness in the system can be a bug, a glitch, or a design vulnerability. These applications are often websites, but can include databases (like SQL), standard services (like SMB or SSH), network device administration and management protocols (like SNMP and Smart Install), and any other applications with Internet accessible open sockets, such as web servers and related services."
+    },
+    {
+      "id": "AML.T0050",
+      "name": "Command and Scripting Interpreter",
+      "tactic": "Execution",
+      "description": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries. These interfaces and languages provide ways of interacting with computer systems and are a common feature across many different platforms. Most systems come with some built-in command-line interface and scripting capabilities, for example, macOS and Linux distributions include some flavor of Unix Shell while Windows installations include the Windows Command Shell and PowerShell. There are also cross-platform interpreters such as Python, as well as those commonly associated with client applications such as JavaScript and Visual Basic. Adversaries may abuse these technologies in various ways as a means of executing arbitrary commands. Commands and scripts can be embedded in Initial Access payloads delivered to victims as lure documents or as secondary payloads downloaded from an existing C2. Adversaries may also execute commands through interactive terminals/shells, as well as utilize various Remote Services in order to achieve remote Execution."
+    }
+  ]
+}

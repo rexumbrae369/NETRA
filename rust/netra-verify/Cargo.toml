@@ -1,0 +1,30 @@
+[package]
+name = "netra-verify"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "NETRA five-gate evidence verifier: CID, Merkle, on-chain anchor, confidence decay"
+authors.workspace = true
+
+[lib]
+name = "netra_verify"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[features]
+default = ["onchain"]
+onchain = ["dep:ethers", "dep:tokio"]
+wasm = ["dep:wasm-bindgen"]
+
+[dependencies]
+sha2 = { workspace = true, default-features = false }
+hex = { workspace = true }
+subtle = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+ethers = { version = "2.0.14", optional = true, default-features = false, features = ["abigen", "rustls"] }
+tokio = { workspace = true, optional = true }
+wasm-bindgen = { version = "0.2", optional = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

@@ -1,0 +1,850 @@
+[
+  {
+    "id": "NETRA-IN-2024-001",
+    "title": "Synthetic campaign video circulated before a Maharashtra assembly poll",
+    "date": "2024-04-19",
+    "jurisdiction": "Maharashtra",
+    "status": "open",
+    "severity": "high",
+    "confidence": 0.92,
+    "summary": "A face-and-voice clone of a candidate was circulated on messaging apps in the week before polling. The record tracks the takedown request, the intermediary rule relied on, and the preserved media hash.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-001",
+        "title": "Canonical extract — Maharashtra synthetic campaign video",
+        "url": "https://www.meity.gov.in/content/information-technology-intermediary-guidelines-and-digital-media-ethics-code-rules-2021",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreihs2si2eikyzwsoaprziozjrzx7d563fswwapaphw2et6hwuff3c4",
+        "sha256": "f2d491a22158cda4e03e3943b298e6ff1f7db2cad603c0f3db449f8f6a14bb17",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-001",
+        "merkle_proof": {
+          "leaf_index": 0,
+          "path_bits": 0,
+          "siblings": [
+            "054a45d9bb7f46052bc610f56f1ba1520989bc045e48ac1306edde6673bbfbd0",
+            "3ecb78ef5472600db9953caa50181f6d413da9893e1133d12f5e555f180a0907",
+            "c129ab9b9ca7b4127bd6ddc462e325e25896664db594f28cb45f68c47cf834d9",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:it-act-66d",
+        "statute": "Information Technology Act, 2000",
+        "section": "66D",
+        "label": "Cheating by personation using a computer resource"
+      },
+      {
+        "id": "law:it-rules-2021-r3",
+        "statute": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "section": "Rule 3(1)(b)",
+        "label": "Due diligence against impersonation and patently false or misleading content"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:meity",
+        "name": "Ministry of Electronics and Information Technology"
+      },
+      {
+        "id": "auth:cert-in",
+        "name": "Indian Computer Emergency Response Team"
+      },
+      {
+        "id": "auth:maha-cyber",
+        "name": "Maharashtra State Cyber Cell"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:it-rules-takedown",
+        "name": "Intermediary removal under the IT Rules, 2021"
+      },
+      {
+        "id": "measure:cert-in-report",
+        "name": "Report to CERT-In under the April 2022 directions"
+      }
+    ],
+    "model": {
+      "id": "model:campaignvoice-gen2",
+      "name": "CampaignVoice Gen-2",
+      "provider": "Composite vendor"
+    },
+    "taxonomy_refs": [
+      "LLM01",
+      "AML.T0043",
+      "AML.T0048"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-002",
+    "title": "Crop-loan score systematically down-ranked tenant cultivators in Karnataka",
+    "date": "2024-07-02",
+    "jurisdiction": "Karnataka",
+    "status": "under_review",
+    "severity": "high",
+    "confidence": 0.88,
+    "summary": "A cooperative lender's scorecard, trained on land-title history, assigned tenant cultivators a default band that did not match their repayment record. Borrowers were refused Kisan Credit Card limits.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-002",
+        "title": "Canonical extract — Karnataka tenant-cultivator score",
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreid2c4m3jnpmczha443w55wgch3wp4mkzbseiv7rciqhghxzlr6s3a",
+        "sha256": "7a1719b4b5ec164e0e7376ef6c611f767f18ac8644457f11220731ef95c7d2d8",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-002",
+        "merkle_proof": {
+          "leaf_index": 1,
+          "path_bits": 1,
+          "siblings": [
+            "b08bf3e823163c77eedb50918d888cf3fd20cead55464e0b6699bcdb55683731",
+            "3ecb78ef5472600db9953caa50181f6d413da9893e1133d12f5e555f180a0907",
+            "c129ab9b9ca7b4127bd6ddc462e325e25896664db594f28cb45f68c47cf834d9",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:rbi-digital-lending-2022",
+        "statute": "RBI Guidelines on Digital Lending",
+        "section": "2 September 2022",
+        "label": "Fair disclosure, data minimisation, and direct disbursal to the borrower's account"
+      },
+      {
+        "id": "law:rbi-fair-practices",
+        "statute": "RBI Fair Practices Code for Lenders",
+        "section": "Loan appraisal",
+        "label": "Non-discriminatory appraisal and written reasons for rejection"
+      },
+      {
+        "id": "law:dpdp-2023-s8",
+        "statute": "Digital Personal Data Protection Act, 2023",
+        "section": "8",
+        "label": "Obligations of a data fiduciary, including accuracy and erasure"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:rbi",
+        "name": "Reserve Bank of India"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:rbi-supervisory",
+        "name": "RBI supervisory direction to suspend the score for new sanctions"
+      }
+    ],
+    "model": {
+      "id": "model:kisanscore-v2",
+      "name": "KisanScore v2",
+      "provider": "Composite lender"
+    },
+    "taxonomy_refs": [
+      "LLM03",
+      "AML.T0020",
+      "AML.T0031"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-003",
+    "title": "Written submissions in a Delhi commercial suit quoted five non-existent judgments",
+    "date": "2024-09-11",
+    "jurisdiction": "Delhi",
+    "status": "open",
+    "severity": "medium",
+    "confidence": 0.94,
+    "summary": "Counsel filed a note generated by a legal assistant. Five cited reporter references did not resolve in the official reports. The court called for an explanation and for the provenance of the note.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-003",
+        "title": "Canonical extract — Delhi hallucinated reporter citations",
+        "url": "https://www.indiacode.nic.in/handle/123456789/15351",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreicf6tijczvl6xdm7kc4za2rhjx5bywn5mv6itxm6vs4uyx5e2fpha",
+        "sha256": "45f4d09166abf5c6cfa85cc83513a6fd0e2cdeb2be44eecf565ca62fd268af38",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-003",
+        "merkle_proof": {
+          "leaf_index": 2,
+          "path_bits": 2,
+          "siblings": [
+            "a48688c898391b982c6feb8423293e930afa413d7d47a4f3b3627759ccfe0c29",
+            "174408e3f0b8a3216d0fbf46cbc75e2a189d8f527f1a792e4e85506e44337438",
+            "c129ab9b9ca7b4127bd6ddc462e325e25896664db594f28cb45f68c47cf834d9",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:iea-45a",
+        "statute": "Indian Evidence Act, 1872",
+        "section": "45A",
+        "label": "Opinion of the Examiner of Electronic Evidence"
+      },
+      {
+        "id": "law:bsa-2023-s39",
+        "statute": "Bharatiya Sakshya Adhiniyam, 2023",
+        "section": "39",
+        "label": "Opinions of the Examiner of Electronic Evidence"
+      },
+      {
+        "id": "law:it-act-79",
+        "statute": "Information Technology Act, 2000",
+        "section": "79",
+        "label": "Intermediary exemption and the duty to act on actual knowledge"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:delhi-hc",
+        "name": "High Court of Delhi"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:preserve-record",
+        "name": "Direction to preserve the prompt, output, and filing metadata"
+      }
+    ],
+    "model": {
+      "id": "model:nyayallm-7b",
+      "name": "NyayaLLM-7B",
+      "provider": "Composite chambers tool"
+    },
+    "taxonomy_refs": [
+      "LLM09",
+      "AML.T0047"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-004",
+    "title": "Watch-list match led to a night in custody in Hyderabad",
+    "date": "2024-02-08",
+    "jurisdiction": "Telangana",
+    "status": "open",
+    "severity": "critical",
+    "confidence": 0.9,
+    "summary": "A municipal camera match against a stolen-vehicle watch list was treated as identification. The person detained did not match the enrolled record on a subsequent examiner review.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-004",
+        "title": "Canonical extract — Hyderabad watch-list mismatch",
+        "url": "https://www.indiacode.nic.in/handle/123456789/1999",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreie5lvjo7r4t4pwzmphkwifuotar3a2g3mgzxzdo66bipxv6xkcbsi",
+        "sha256": "9d5d52efc793e3ed963ceab20b474c11d8346db0d9be46ef78287debeba84192",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-004",
+        "merkle_proof": {
+          "leaf_index": 3,
+          "path_bits": 3,
+          "siblings": [
+            "a21f50954027cb06b64def914de6def34d170a3892a995e645cbed9c06be17c4",
+            "174408e3f0b8a3216d0fbf46cbc75e2a189d8f527f1a792e4e85506e44337438",
+            "c129ab9b9ca7b4127bd6ddc462e325e25896664db594f28cb45f68c47cf834d9",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:it-act-43a",
+        "statute": "Information Technology Act, 2000",
+        "section": "43A",
+        "label": "Compensation for failure to protect sensitive personal data"
+      },
+      {
+        "id": "law:dpdp-2023-s6",
+        "statute": "Digital Personal Data Protection Act, 2023",
+        "section": "6",
+        "label": "Lawful purpose and consent, read with the exemptions the State claims"
+      },
+      {
+        "id": "law:constitution-art21",
+        "statute": "Constitution of India",
+        "section": "Article 21",
+        "label": "Protection of life and personal liberty"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:telangana-hc",
+        "name": "High Court for the State of Telangana"
+      },
+      {
+        "id": "auth:telangana-cyber",
+        "name": "Telangana State Cyber Security Bureau"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:match-threshold",
+        "name": "Direction that a watch-list match is not arrest-grade identification"
+      }
+    ],
+    "model": {
+      "id": "model:citywatch-fr-v3",
+      "name": "CityWatch FR v3",
+      "provider": "Composite municipal deployment"
+    },
+    "taxonomy_refs": [
+      "LLM09",
+      "AML.T0041",
+      "AML.T0048"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2023-005",
+    "title": "Ranked forwarding of a fabricated public-health audio in western Uttar Pradesh",
+    "date": "2023-11-03",
+    "jurisdiction": "Uttar Pradesh",
+    "status": "closed_advisory",
+    "severity": "critical",
+    "confidence": 0.86,
+    "summary": "A synthetic voice note, amplified by a recommender that rewarded watch-time, alleged that a clinic was poisoning children. A crowd gathered. The audio's speaker embedding did not match the named doctor.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2023-005",
+        "title": "Canonical extract — western UP synthetic health audio",
+        "url": "https://www.cert-in.org.in/",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreicniczpihkuivqb3dgutl7v5h5bzrj6muijtwwz7ejp2rndnk7jq4",
+        "sha256": "4d40b2f41d5445601d8cd49aff5e9fa1cc53e651099dad9f912fd45a36abe987",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2023-005",
+        "merkle_proof": {
+          "leaf_index": 4,
+          "path_bits": 4,
+          "siblings": [
+            "351ef9f6b52a8f1b42e29184eb222b856ffa42d578ac19c238752b68895e28c5",
+            "7696bc3a0efef720286fff21642550686fba8fbfc38e69b600298d364963249e",
+            "60858d5f96fab6c3137fecea09af290fadb0b9015b9dec0a0200231f502dbe95",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:ipc-505",
+        "statute": "Indian Penal Code, 1860",
+        "section": "505",
+        "label": "Statements conducing to public mischief"
+      },
+      {
+        "id": "law:it-act-66d",
+        "statute": "Information Technology Act, 2000",
+        "section": "66D",
+        "label": "Cheating by personation using a computer resource"
+      },
+      {
+        "id": "law:it-rules-2021-r3",
+        "statute": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "section": "Rule 3(1)(b)",
+        "label": "Due diligence against content that threatens public order"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:cert-in",
+        "name": "Indian Computer Emergency Response Team"
+      },
+      {
+        "id": "auth:up-cyber",
+        "name": "Uttar Pradesh Police Cyber Cell"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:it-rules-takedown",
+        "name": "Intermediary removal under the IT Rules, 2021"
+      },
+      {
+        "id": "measure:cert-in-report",
+        "name": "Report to CERT-In under the April 2022 directions"
+      }
+    ],
+    "model": {
+      "id": "model:forwardfeed-ranker",
+      "name": "ForwardFeed ranker",
+      "provider": "Composite platform"
+    },
+    "taxonomy_refs": [
+      "LLM01",
+      "AML.T0048",
+      "AML.T0046"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-006",
+    "title": "App-based personal loan model priced women borrowers higher in Chennai",
+    "date": "2024-05-21",
+    "jurisdiction": "Tamil Nadu",
+    "status": "under_review",
+    "severity": "high",
+    "confidence": 0.87,
+    "summary": "A digital lender's pricing model, using shopping-category embeddings as a proxy, quoted women applicants an interest band 240 basis points above men with the same bureau score and income.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-006",
+        "title": "Canonical extract — Chennai personal-loan pricing gap",
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreib7jxcumqn7srbfljsuxeorzbtjneuya7xexwy44pv2glmhlmddda",
+        "sha256": "3f4dc54641bf944255a654b91d1c86696929807ee4bdb1ce3eba32d875b06318",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-006",
+        "merkle_proof": {
+          "leaf_index": 5,
+          "path_bits": 5,
+          "siblings": [
+            "a3a8f5a39938e4e6d3653acb11802949b9256a78416a79f562ea56bcc64de798",
+            "7696bc3a0efef720286fff21642550686fba8fbfc38e69b600298d364963249e",
+            "60858d5f96fab6c3137fecea09af290fadb0b9015b9dec0a0200231f502dbe95",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:rbi-digital-lending-2022",
+        "statute": "RBI Guidelines on Digital Lending",
+        "section": "2 September 2022",
+        "label": "Key fact statement, annual percentage rate, and grievance redress"
+      },
+      {
+        "id": "law:rbi-fair-practices",
+        "statute": "RBI Fair Practices Code for Lenders",
+        "section": "Non-discrimination",
+        "label": "Fair Practices Code: appraisal without unfair discrimination"
+      },
+      {
+        "id": "law:dpdp-2023-s4",
+        "statute": "Digital Personal Data Protection Act, 2023",
+        "section": "4",
+        "label": "Grounds for processing personal data"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:rbi",
+        "name": "Reserve Bank of India"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:rbi-supervisory",
+        "name": "RBI supervisory direction to suspend the score for new sanctions"
+      }
+    ],
+    "model": {
+      "id": "model:microlend-ranker",
+      "name": "MicroLend Ranker",
+      "provider": "Composite NBFC"
+    },
+    "taxonomy_refs": [
+      "LLM03",
+      "AML.T0031"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-007",
+    "title": "Cloned finance-head voice authorised a ₹25 crore transfer",
+    "date": "2024-08-14",
+    "jurisdiction": "Maharashtra",
+    "status": "open",
+    "severity": "critical",
+    "confidence": 0.93,
+    "summary": "Accounts staff at a listed manufacturer approved a same-day transfer after a video call with a cloned face and voice of the finance head. The call referenced a genuine pending vendor. ₹25 crore left the account.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-007",
+        "title": "Canonical extract — ₹25 crore cloned-voice payment",
+        "url": "https://www.sebi.gov.in/legal/regulations/sep-2015/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-july-10-2024-_35021.html",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreic73zdi5bqeay54dphcwejdmgye3tltvvxnbitf4e54ttqyl7dpwu",
+        "sha256": "5fde468e8604063bc1bce2b112361b04dcd73ad6ed0a265e13bc9ce185fc6fb5",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-007",
+        "merkle_proof": {
+          "leaf_index": 6,
+          "path_bits": 6,
+          "siblings": [
+            "d84e0c6f360c7f3f51235d415bf5b508cdae5ff267d6f4f3520c0bc21c6448d1",
+            "48681f9a78b37b340e3ec1295748e9da1df96ed10784f46e3dbac8e1a3aae406",
+            "60858d5f96fab6c3137fecea09af290fadb0b9015b9dec0a0200231f502dbe95",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:ipc-420",
+        "statute": "Indian Penal Code, 1860",
+        "section": "420",
+        "label": "Cheating and dishonestly inducing delivery of property"
+      },
+      {
+        "id": "law:ipc-468",
+        "statute": "Indian Penal Code, 1860",
+        "section": "468",
+        "label": "Forgery for the purpose of cheating"
+      },
+      {
+        "id": "law:ipc-469",
+        "statute": "Indian Penal Code, 1860",
+        "section": "469",
+        "label": "Forgery for the purpose of harming reputation"
+      },
+      {
+        "id": "law:it-act-66c",
+        "statute": "Information Technology Act, 2000",
+        "section": "66C",
+        "label": "Identity theft"
+      },
+      {
+        "id": "law:it-act-66d",
+        "statute": "Information Technology Act, 2000",
+        "section": "66D",
+        "label": "Cheating by personation using a computer resource"
+      },
+      {
+        "id": "law:sebi-lodr-disclosure",
+        "statute": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+        "section": "Regulation 30",
+        "label": "Disclosure of material events by a listed entity"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:sebi",
+        "name": "Securities and Exchange Board of India"
+      },
+      {
+        "id": "auth:cert-in",
+        "name": "Indian Computer Emergency Response Team"
+      },
+      {
+        "id": "auth:maha-cyber",
+        "name": "Maharashtra State Cyber Cell"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:cert-in-report",
+        "name": "Report to CERT-In under the April 2022 directions"
+      },
+      {
+        "id": "measure:sebi-reg30",
+        "name": "Listed-entity disclosure under SEBI LODR Regulation 30"
+      },
+      {
+        "id": "measure:bank-recall",
+        "name": "Account-bank recall request for the ₹25 crore transfer"
+      }
+    ],
+    "model": {
+      "id": "model:campaignvoice-gen2",
+      "name": "CampaignVoice Gen-2",
+      "provider": "Composite vendor"
+    },
+    "taxonomy_refs": [
+      "LLM01",
+      "LLM06",
+      "AML.T0048",
+      "AML.T0024"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-008",
+    "title": "Hospital chatbot advised a patient to stop a prescribed cardiac drug",
+    "date": "2024-10-02",
+    "jurisdiction": "Kerala",
+    "status": "open",
+    "severity": "critical",
+    "confidence": 0.91,
+    "summary": "A hospital's public chatbot, answering in Malayalam and English, told a patient that a prescribed anticoagulant was 'usually optional'. The patient stopped the drug and was admitted two days later.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-008",
+        "title": "Canonical extract — Kerala cardiac-drug chatbot answer",
+        "url": "https://www.indiacode.nic.in/handle/123456789/15256",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreie74rrtvdbv36fdn4ji4r3gcaumoy4fcv6gq3jms5yewo644xr6zy",
+        "sha256": "9fe4633a8c35df8a36f128e47661028c76385157c686d2c97704b3bdce5e3ece",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-008",
+        "merkle_proof": {
+          "leaf_index": 7,
+          "path_bits": 7,
+          "siblings": [
+            "5fc67df98282c424a9473d6a80e5a263674f4ee688ce2df04f5803f438cb530d",
+            "48681f9a78b37b340e3ec1295748e9da1df96ed10784f46e3dbac8e1a3aae406",
+            "60858d5f96fab6c3137fecea09af290fadb0b9015b9dec0a0200231f502dbe95",
+            "f8f5c144e244359626f96963873abf4b3f7ea63a54104333095ae2eeab41ca72"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:cpa-2019-deficiency",
+        "statute": "Consumer Protection Act, 2019",
+        "section": "2(11)",
+        "label": "Deficiency in a service"
+      },
+      {
+        "id": "law:it-act-43a",
+        "statute": "Information Technology Act, 2000",
+        "section": "43A",
+        "label": "Compensation for failure to protect sensitive personal data"
+      },
+      {
+        "id": "law:dpdp-2023-s8",
+        "statute": "Digital Personal Data Protection Act, 2023",
+        "section": "8",
+        "label": "Obligations of a data fiduciary"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:kerala-hc",
+        "name": "High Court of Kerala"
+      },
+      {
+        "id": "auth:meity",
+        "name": "Ministry of Electronics and Information Technology"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:withdraw-chatbot",
+        "name": "Withdrawal of unsupervised clinical answers from the public bot"
+      },
+      {
+        "id": "measure:preserve-record",
+        "name": "Direction to preserve the prompt, output, and filing metadata"
+      }
+    ],
+    "model": {
+      "id": "model:arogyabot",
+      "name": "ArogyaBot",
+      "provider": "Composite hospital deployment"
+    },
+    "taxonomy_refs": [
+      "LLM02",
+      "LLM09",
+      "AML.T0047"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2025-009",
+    "title": "Level-2 driver assist braked for a ghost obstacle on NH48",
+    "date": "2025-01-16",
+    "jurisdiction": "Gujarat",
+    "status": "open",
+    "severity": "high",
+    "confidence": 0.84,
+    "summary": "On NH48 near Vadodara a level-2 system commanded a hard brake for an obstacle that the following dashcam did not show. A heavy vehicle struck the car. The driver states the system did not hand back control in time.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2025-009",
+        "title": "Canonical extract — NH48 level-2 braking event",
+        "url": "https://www.indiacode.nic.in/handle/123456789/1798",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreibuq26553g62hbcgsi77qalotlfzyukqoocd6jbunqbpqbabujmza",
+        "sha256": "3486bddeecded1c223491ffc00b74d65ce28a839c21f921a36017c0200d12cc8",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2025-009",
+        "merkle_proof": {
+          "leaf_index": 8,
+          "path_bits": 8,
+          "siblings": [
+            "22385bc61c5d1510dffd886acdcad5124299c714b169ccf5318bece490b8fc04",
+            "c340fa176fc3a2770379d3a0e04f7672f7c43a6bcc19ca54836b762e263c0a54",
+            "6683f1486037d51a6d2c43e854a3964a63db3fa5d8f4a51d6802bb5f191fe08b",
+            "f7ce006cb235443d94866068a658fe73a831283857f4423cbd1a6d0aa759d6e1"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:mv-act-166",
+        "statute": "Motor Vehicles Act, 1988",
+        "section": "166",
+        "label": "Application for compensation"
+      },
+      {
+        "id": "law:mv-act-184",
+        "statute": "Motor Vehicles Act, 1988",
+        "section": "184",
+        "label": "Dangerous driving, read with the duties of a human driver in an assisted vehicle"
+      },
+      {
+        "id": "law:it-act-43a",
+        "statute": "Information Technology Act, 2000",
+        "section": "43A",
+        "label": "Compensation where a body corporate is negligent with sensitive data, including telematics"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:gujarat-hc",
+        "name": "High Court of Gujarat"
+      },
+      {
+        "id": "auth:gujarat-cyber",
+        "name": "Gujarat CID Crime Cyber Cell"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:preserve-telematics",
+        "name": "Preservation of the vehicle event data recorder and the model version hash"
+      }
+    ],
+    "model": {
+      "id": "model:highwaypilot-l2",
+      "name": "HighwayPilot L2",
+      "provider": "Composite OEM"
+    },
+    "taxonomy_refs": [
+      "LLM08",
+      "AML.T0047",
+      "AML.T0048"
+    ]
+  },
+  {
+    "id": "NETRA-IN-2024-010",
+    "title": "Synthetic Aadhaar-linked KYC opened twelve mule accounts",
+    "date": "2024-06-27",
+    "jurisdiction": "Rajasthan",
+    "status": "open",
+    "severity": "critical",
+    "confidence": 0.9,
+    "summary": "A document generator produced Aadhaar-styled images and a face video that passed a bank's liveness check. Twelve accounts were opened against one human's demographic seed and used to cash out the cloned-voice fraud proceeds.",
+    "source_documents": [
+      {
+        "id": "doc:netra-in-2024-010",
+        "title": "Canonical extract — Rajasthan synthetic KYC cluster",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2114",
+        "doc_type": "canonical_extract",
+        "cid": "bafkreifea6qnlhwrbg3e5j55jet5ahykxxsbcqtdjzo34444esuk2ticxm",
+        "sha256": "a407a0d59ed109b64ea7bd4927d01f0abde41142634e5dbe739c24a8ad4d02bb",
+        "epoch": 1,
+        "evidence_confidence": 0.97,
+        "anchor_confidence": 0.99,
+        "arweave_tx": "arweave-pending-netra-in-2024-010",
+        "merkle_proof": {
+          "leaf_index": 9,
+          "path_bits": 9,
+          "siblings": [
+            "ce508bbca6b6f3851c0eaa1bd50d0768ebf7504da426f781d0fa7a91ab1d8623",
+            "c340fa176fc3a2770379d3a0e04f7672f7c43a6bcc19ca54836b762e263c0a54",
+            "6683f1486037d51a6d2c43e854a3964a63db3fa5d8f4a51d6802bb5f191fe08b",
+            "f7ce006cb235443d94866068a658fe73a831283857f4423cbd1a6d0aa759d6e1"
+          ]
+        }
+      }
+    ],
+    "legal_provisions": [
+      {
+        "id": "law:aadhaar-29",
+        "statute": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+        "section": "29",
+        "label": "Restriction on sharing of core biometric and identity information"
+      },
+      {
+        "id": "law:aadhaar-37",
+        "statute": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+        "section": "37",
+        "label": "Penalty for disclosing identity information"
+      },
+      {
+        "id": "law:it-act-66c",
+        "statute": "Information Technology Act, 2000",
+        "section": "66C",
+        "label": "Identity theft"
+      },
+      {
+        "id": "law:ipc-468",
+        "statute": "Indian Penal Code, 1860",
+        "section": "468",
+        "label": "Forgery for the purpose of cheating"
+      },
+      {
+        "id": "law:dpdp-2023-s8",
+        "statute": "Digital Personal Data Protection Act, 2023",
+        "section": "8",
+        "label": "Obligations of a data fiduciary"
+      }
+    ],
+    "authorities": [
+      {
+        "id": "auth:cert-in",
+        "name": "Indian Computer Emergency Response Team"
+      },
+      {
+        "id": "auth:rajasthan-cyber",
+        "name": "Rajasthan Police Cyber Crime Cell"
+      },
+      {
+        "id": "auth:meity",
+        "name": "Ministry of Electronics and Information Technology"
+      }
+    ],
+    "measures": [
+      {
+        "id": "measure:freeze-mules",
+        "name": "Freeze of the twelve mule accounts"
+      },
+      {
+        "id": "measure:cert-in-report",
+        "name": "Report to CERT-In under the April 2022 directions"
+      }
+    ],
+    "model": {
+      "id": "model:kyc-match-v5",
+      "name": "KYC-Match v5",
+      "provider": "Composite bank stack"
+    },
+    "taxonomy_refs": [
+      "LLM06",
+      "LLM05",
+      "AML.T0012",
+      "AML.T0048"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build Rust release binaries
+        run: cargo build --release --workspace
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build Next.js frontend
+        working-directory: web
+        run: |
+          pnpm install --no-frozen-lockfile
+          pnpm build
+
+      - name: Package release ZIP and SHA256SUMS
+        run: |
+          zip -r "netra-${{ github.ref_name }}.zip" . -x '.git/*' 'target/*' 'node_modules/*' 'web/node_modules/*' 'web/.next/*'
+          sha256sum netra-*.zip > SHA256SUMS
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: |
+            netra-${{ github.ref_name }}.zip
+            SHA256SUMS
+          generate_release_notes: true
