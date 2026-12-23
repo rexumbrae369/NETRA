@@ -10,4 +10,4 @@ NETRA is committed to providing a respectful, harassment-free, and evidence-driv
 
 ## Enforcement
 
-Report unacceptable behavior privately to `conduct@netra.observer`.
+Report unacceptable behavior privately to `pruthvirajsabale2024.ainds@mmcoe.edu.in`.
