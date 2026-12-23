@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/banner.svg" alt="NETRA: don't trust the claim, verify it" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com"><img src="https://shields.io" alt="Download ZIP"></a>
-  <a href="https://github.com"><img src="https://shields.io" alt="Release"></a>
-  <a href="https://github.com"><img src="https://shields.io" alt="CI"></a>
-  <a href="LICENSE"><img src="https://shields.io" alt="License"></a>
+  <a href="https://github.com/rexumbrae369/NETRA/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-ZIP-blue?style=for-the-badge&logo=github" alt="Download ZIP"></a>
+  <a href="https://github.com/rexumbrae369/NETRA/releases/latest"><img src="https://img.shields.io/github/v/release/rexumbrae369/NETRA?style=for-the-badge&logo=github" alt="Release"></a>
+  <a href="https://github.com/rexumbrae369/NETRA/actions"><img src="https://img.shields.io/github/actions/workflow/status/rexumbrae369/NETRA/ci.yml?style=for-the-badge" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--4.0-green?style=for-the-badge" alt="License"></a>
 </p>
 
 <p align="center"><a href="#why-netra">Why</a> | <a href="#the-journey-of-a-claim">Journey</a> | <a href="#how-a-claim-is-verified">Verification</a> | <a href="#try-the-confidence-math">Confidence</a> | <a href="#statutory-hooks">Law</a> | <a href="#architecture">Architecture</a> | <a href="#quickstart">Quickstart</a> | <a href="#faq">FAQ</a> | <a href="#contribute">Contribute</a></p>
